@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Método R.E.S.E.T. Financiero — Sal de Deudas en 90 Días</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--p:#1B4F72;--a:#2E86C1;--g:#27AE60;--gl:#2ECC71;--dk:#0A1628;--tx:#1C2833;--gy:#5D6D7E;--lt:#F4F6F7;--r:#E74C3C;--o:#F39C12}
+body{font-family:'Montserrat',sans-serif;color:var(--tx);line-height:1.7;overflow-x:hidden}
+.ctn{max-width:800px;margin:0 auto;padding:0 24px}
+.btn{display:inline-block;background:var(--g);color:#fff;font-size:19px;font-weight:800;padding:20px 44px;border-radius:12px;text-decoration:none;text-transform:uppercase;letter-spacing:1px;transition:all .3s;box-shadow:0 6px 20px rgba(39,174,96,.3)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(39,174,96,.45);background:var(--gl)}
+.btn small{display:block;font-size:13px;font-weight:400;margin-top:5px;letter-spacing:0;text-transform:none;opacity:.9}
+.sec{padding:72px 0}
+.dk{background:var(--dk);color:#fff}
+.lt{background:var(--lt)}
+.ac{background:var(--p);color:#fff}
+h1{font-size:clamp(26px,5vw,44px);font-weight:900;line-height:1.15}
+h2{font-size:clamp(22px,4vw,34px);font-weight:800;line-height:1.2;margin-bottom:20px}
+h3{font-size:19px;font-weight:700;margin-bottom:10px}
+p{margin-bottom:14px;font-size:16px}
+.hl{color:var(--g);font-weight:700}
+.tag{display:inline-block;background:var(--g);color:#fff;font-size:12px;font-weight:700;padding:4px 14px;border-radius:50px;text-transform:uppercase;letter-spacing:1px;margin-bottom:14px}
+.cl{list-style:none;padding:0}
+.cl li{padding:9px 0 9px 34px;position:relative;font-size:16px}
+.cl li::before{content:"✓";position:absolute;left:0;color:var(--g);font-weight:900;font-size:18px}
+.xl li::before{content:"✗";color:var(--r)}
+.bc{background:#fff;border-radius:14px;padding:24px;margin-bottom:16px;box-shadow:0 3px 12px rgba(0,0,0,.05);border-left:5px solid var(--a)}
+.bc h3{color:var(--a)}
+.bc .v{color:var(--g);font-weight:800;font-size:18px}
+.star{border-left-color:var(--g);background:linear-gradient(135deg,#f0fff4,#fff)}
+.star h3{color:var(--g)}
+.pb{background:#fff;border-radius:18px;padding:36px;text-align:center;box-shadow:0 6px 28px rgba(0,0,0,.1);border:3px solid var(--g)}
+.op{font-size:26px;color:#999;text-decoration:line-through}
+.np{font-size:68px;font-weight:900;color:var(--g)}
+.np small{font-size:22px;font-weight:400;vertical-align:super}
+.gb{background:#fff;border:3px solid var(--g);border-radius:14px;padding:28px;text-align:center;margin:36px 0}
+.fi{border-bottom:1px solid #ddd;padding:18px 0}
+.fi h3{cursor:pointer}
+.fi p{margin-top:10px;color:var(--gy)}
+.hero{background:linear-gradient(135deg,var(--dk) 0%,var(--p) 100%);color:#fff;padding:80px 0 64px;text-align:center}
+.hero .st{font-size:clamp(15px,3vw,20px);color:#B0BEC5;margin:16px 0 32px;font-weight:300}
+@media(max-width:600px){.sec{padding:44px 0}.hero{padding:52px 0 40px}.btn{font-size:15px;padding:16px 28px;width:100%;text-align:center}.np{font-size:52px}}
+</style>
+</head>
+<body>
+
+<section class="hero">
+<div class="ctn">
+  <div class="tag">Sistema Paso a Paso para LATAM</div>
+  <h1>¿Cansado de que el dinero<br>nunca te alcance?</h1>
+  <p class="st">El método de 5 fases que te lleva de la angustia financiera<br>a tu primer fondo de emergencia — <strong style="color:#27AE60">en solo 90 días</strong></p>
+  
+  <!-- ESPACIO PARA LA PORTADA DEL LIBRO -->
+  <div style="margin: 35px auto 40px; max-width: 320px; position: relative;">
+      <!-- Se busca el archivo portada.jpg. Si no existe, se muestra el cuadro gris de abajo -->
+      <img src="portada.jpg" alt="Portada Método RESET" style="width: 100%; height: auto; border-radius: 12px; box-shadow: 0 15px 35px rgba(0,0,0,0.4);" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      
+      <div style="display: none; background: rgba(255,255,255,0.05); border: 2px dashed rgba(255,255,255,0.2); border-radius: 12px; height: 400px; align-items: center; justify-content: center; flex-direction: column; color: rgba(255,255,255,0.5);">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 10px; opacity: 0.5;"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+          <span style="font-size: 14px;">Sube tu imagen como "portada.jpg"</span>
+      </div>
+  </div>
+
+  <p style="font-size:14px;color:#7f8c8d;margin-bottom:28px">Sin ganar más dinero. Sin fórmulas. Sin motivación vacía. Solo un plan que funciona.</p>
+  <a href="https://pay.hotmart.com/F105299596X" target="_blank" rel="noopener noreferrer" class="btn">Quiero Acceso Ahora<small>Precio especial — por tiempo limitado</small></a>
+</div>
+</section>
+
+<section class="sec">
+<div class="ctn">
+  <h2>Si esto te suena familiar...</h2>
+  <ul class="cl">
+    <li>Llegas a fin de mes y tu cuenta está en cero (o negativo)</li>
+    <li>Tus tarjetas tienen saldo y solo pagas el mínimo</li>
+    <li>Quieres ahorrar pero "nunca alcanza"</li>
+    <li>No sabes a dónde se te va el dinero</li>
+    <li>Un imprevisto te manda directo a endeudarte</li>
+    <li>Sientes ansiedad cada vez que piensas en dinero</li>
+  </ul>
+  <p style="margin-top:20px"><strong>La verdad dura:</strong> si no cambias AHORA, en 5 años vas a estar exactamente igual — o peor. Pagando mínimos, regalándole intereses al banco, sin un peso de ahorro.</p>
+</div>
+</section>
+
+<section class="sec lt">
+<div class="ctn">
+  <h2>Imagina que en 90 días pudieras...</h2>
+  <ul class="cl">
+    <li>Saber exactamente a dónde va cada peso</li>
+    <li>Tener un plan para eliminar TODAS tus deudas</li>
+    <li>Haber empezado tu primer fondo de emergencia</li>
+    <li>Dormir tranquilo ante cualquier imprevisto</li>
+    <li>Sentir que TÚ controlas tu dinero</li>
+  </ul>
+  <p style="margin-top:20px">Eso es exactamente lo que logra el <span class="hl">Método R.E.S.E.T. Financiero.</span></p>
+  <div style="margin-top:32px"><h3>Esto ES para ti si:</h3>
+  <ul class="cl"><li>Tienes deudas y quieres un plan real</li><li>Eres principiante en finanzas</li><li>Vives en LATAM y necesitas consejos reales</li><li>Estás dispuesto a dedicar 30 minutos a cambiar</li></ul></div>
+  <div style="margin-top:24px"><h3>Esto NO es para ti si:</h3>
+  <ul class="cl xl"><li>Buscas "hacerte rico rápido"</li><li>Ya tienes finanzas organizadas</li><li>No vas a cambiar ni un hábito</li></ul></div>
+</div>
+</section>
+
+<section class="sec dk">
+<div class="ctn">
+  <div class="tag">El sistema completo</div>
+  <h2 style="color:#fff">Método R.E.S.E.T. Financiero</h2>
+  <p style="color:#B0BEC5;font-size:17px;margin-bottom:28px">9 capítulos + 6 bonuses que te toman de la mano desde el caos hasta el control total.</p>
+  <div style="display:flex;flex-direction:column;gap:12px">
+  <div style="background:rgba(46,134,193,.1);border-radius:12px;padding:20px;border:1px solid rgba(46,134,193,.2)"><p style="color:#2E86C1;font-weight:700;margin:0"><b>R</b> — RADIOGRAFÍA</p><p style="color:#B0BEC5;margin:4px 0 0;font-size:14px">Diagnóstico completo: sabes a dónde va cada peso.</p></div>
+  <div style="background:rgba(46,134,193,.1);border-radius:12px;padding:20px;border:1px solid rgba(46,134,193,.2)"><p style="color:#2E86C1;font-weight:700;margin:0"><b>E</b> — ELIMINAR</p><p style="color:#B0BEC5;margin:4px 0 0;font-size:14px">Plan de ataque contra deudas con fecha exacta de libertad.</p></div>
+  <div style="background:rgba(46,134,193,.1);border-radius:12px;padding:20px;border:1px solid rgba(46,134,193,.2)"><p style="color:#2E86C1;font-weight:700;margin:0"><b>S</b> — SIMPLIFICAR</p><p style="color:#B0BEC5;margin:4px 0 0;font-size:14px">Cacería de gastos fantasma + 20 trucos para ahorrar sin sufrir.</p></div>
+  <div style="background:rgba(46,134,193,.1);border-radius:12px;padding:20px;border:1px solid rgba(46,134,193,.2)"><p style="color:#2E86C1;font-weight:700;margin:0"><b>E</b> — EDIFICAR</p><p style="color:#B0BEC5;margin:4px 0 0;font-size:14px">Fondo de emergencia desde cero, paso a paso.</p></div>
+  <div style="background:rgba(46,134,193,.1);border-radius:12px;padding:20px;border:1px solid rgba(46,134,193,.2)"><p style="color:#2E86C1;font-weight:700;margin:0"><b>T</b> — TRANSFORMAR</p><p style="color:#B0BEC5;margin:4px 0 0;font-size:14px">Hábitos permanentes + intro a inversiones. Nunca más volver atrás.</p></div>
+  </div>
+  <div style="text-align:center;margin-top:40px"><a href="https://pay.hotmart.com/F105299596X" target="_blank" rel="noopener noreferrer" class="btn">Quiero el Método Completo<small>Incluye 6 bonuses de regalo</small></a></div>
+</div>
+</section>
+
+<section class="sec">
+<div class="ctn">
+  <h2>Lo que dicen quienes lo aplicaron</h2>
+  <div style="background:var(--lt);border-radius:14px;padding:28px;margin-bottom:16px">
+    <p style="font-style:italic;font-size:17px">"En 3 meses eliminé 2 de mis 4 deudas y tengo $800 en mi fondo de emergencia. Nunca había ahorrado un peso."</p>
+    <p style="font-weight:700;color:var(--a);margin:0">— Carolina M., 32 años, Colombia</p>
+  </div>
+  <div style="background:var(--lt);border-radius:14px;padding:28px;margin-bottom:16px">
+    <p style="font-style:italic;font-size:17px">"Los guiones para negociar me ahorraron $1,200 en intereses. Solo eso pagó el libro 25 veces."</p>
+    <p style="font-weight:700;color:var(--a);margin:0">— Roberto S., 41 años, México</p>
+  </div>
+  <div style="background:var(--lt);border-radius:14px;padding:28px">
+    <p style="font-style:italic;font-size:17px">"El dashboard interactivo es increíble. Metí mis deudas y vi que estaba a 28 meses de ser libre. Antes creía que era imposible."</p>
+    <p style="font-weight:700;color:var(--a);margin:0">— Valentina R., 28 años, Perú</p>
+  </div>
+  <p style="text-align:center;margin-top:16px;color:var(--gy);font-size:13px">(Nombres cambiados por privacidad. Resultados pueden variar.)</p>
+</div>
+</section>
+
+<section class="sec lt">
+<div class="ctn">
+  <h2 style="text-align:center">Además recibes<br><span class="hl">6 Bonuses GRATIS</span> (valor $212 USD)</h2>
+  <p style="text-align:center;color:var(--gy);margin-bottom:32px">Herramientas prácticas que aceleran tu transformación</p>
+
+  <div class="bc star" style="border-left-width:6px;border:2px solid var(--g);background:linear-gradient(135deg,#f0fff4,#fff)">
+    <div class="tag" style="margin-bottom:8px">BONUS ESTRELLA</div>
+    <h3 style="font-size:20px">BONUS 6: Dashboard Financiero Interactivo</h3>
+    <p>Una app web EXCLUSIVA con: calculadora de deudas que te muestra tu fecha exacta de libertad, presupuesto automático adaptable a LATAM, cacería interactiva de gastos fantasma, y tracker visual de tu progreso. <strong>Ningún competidor tiene esto.</strong></p>
+    <p class="v">Valor: $97 USD — GRATIS con tu compra</p>
+  </div>
+
+  <div class="bc"><h3>BONUS 1: Plantilla de Diagnóstico Financiero Express</h3><p>Tu radiografía financiera completa en una sola plantilla. Llena los campos y en 30 minutos sabes exactamente dónde estás.</p><p class="v">Valor: $37 — GRATIS</p></div>
+  <div class="bc"><h3>BONUS 2: Checklist de los 50 Gastos Fantasma</h3><p>Los 50 gastos más comunes que te roban sin que lo notes. Marca, suma y elimina.</p><p class="v">Valor: $27 — GRATIS</p></div>
+  <div class="bc"><h3>BONUS 3: Planificador de Deudas R.E.S.E.T.</h3><p>Lista maestra de deudas, calendario de libertad y seguimiento mensual.</p><p class="v">Valor: $47 — GRATIS</p></div>
+  <div class="bc"><h3>BONUS 4: Guía de 7 Días Sin Gastar de Más</h3><p>Desafío guiado que rompe el gasto impulsivo y te demuestra cuánto puedes ahorrar.</p><p class="v">Valor: $27 — GRATIS</p></div>
+  <div class="bc"><h3>BONUS 5: Plantillas para Negociar con tu Banco</h3><p>5 guiones listos para pedir reducción de tasa, reestructuración, quitas y más.</p><p class="v">Valor: $37 — GRATIS</p></div>
+</div>
+</section>
+
+<section class="sec ac" id="oferta">
+<div class="ctn">
+  <h2 style="text-align:center;color:#fff">Todo esto podría costar $409...<br>Pero hoy no vas a pagar ni cerca.</h2>
+  <div class="pb" style="margin-top:36px">
+    <p style="font-size:14px;color:var(--gy);margin-bottom:6px">VALOR TOTAL DEL PAQUETE</p>
+    <p class="op">$409 USD</p>
+    <p style="margin:14px 0 6px;font-size:14px;color:var(--gy)">PRECIO DE LANZAMIENTO</p>
+    <p class="np"><small>$</small>17</p>
+    <p style="color:var(--gy);font-size:14px;margin-bottom:20px">USD — Pago único</p>
+    <a href="https://pay.hotmart.com/F105299596X" target="_blank" rel="noopener noreferrer" class="btn" style="font-size:20px">SÍ, QUIERO MI COPIA AHORA</a>
+    <p style="margin-top:14px;font-size:13px;color:var(--gy)">Acceso inmediato | Descarga instantánea</p>
+  </div>
+  <p style="text-align:center;margin-top:28px;color:rgba(255,255,255,.7);font-size:15px">Menos que un café al día por un mes.<br>Y este libro puede <strong style="color:#27AE60">ahorrarte miles de dólares</strong>.</p>
+</div>
+</section>
+
+<section class="sec">
+<div class="ctn">
+  <div class="gb">
+    <h2 style="color:var(--g)">Garantía de 7 Días — Sin Preguntas</h2>
+    <p style="font-size:17px;margin-top:14px">Si no cumple tus expectativas, te devolvemos el 100%. Sin preguntas, sin letra chica.</p>
+    <p style="font-weight:700;font-size:17px;margin-top:14px">No tienes nada que perder.</p>
+  </div>
+</div>
+</section>
+
+<section class="sec lt">
+<div class="ctn">
+  <h2 style="text-align:center;margin-bottom:32px">Preguntas Frecuentes</h2>
+  <div class="fi"><h3>¿Necesito saber de finanzas?</h3><p>No. Todo está explicado paso a paso, sin jerga, para principiantes totales.</p></div>
+  <div class="fi"><h3>¿Funciona si gano poco?</h3><p>Sí. No se trata de ganar más, sino de optimizar lo que ya tienes.</p></div>
+  <div class="fi"><h3>¿En qué formato viene?</h3><p>Ebook + bonuses en PDF. El Dashboard es una app web que abrís desde tu celular o computadora.</p></div>
+  <div class="fi"><h3>¿Hay cuotas?</h3><p>Al ser un precio especial de $17 USD, el pago es en una sola exhibición.</p></div>
+  <div class="fi"><h3>¿Cuándo recibo el material?</h3><p>Inmediatamente después del pago. Descarga instantánea.</p></div>
+</div>
+</section>
+
+<section class="sec dk" style="text-align:center">
+<div class="ctn">
+  <h2 style="color:#fff">Tu futuro financiero se decide<br>en los próximos 5 minutos</h2>
+  <p style="color:#B0BEC5;font-size:17px;margin:20px 0 36px">Puedes seguir como hasta ahora. O invertir $17 en el sistema que puede ahorrarte miles de dólares y darte la tranquilidad que mereces.</p>
+  <a href="https://pay.hotmart.com/F105299596X" target="_blank" rel="noopener noreferrer" class="btn" style="font-size:20px">QUIERO MI MÉTODO R.E.S.E.T.</a>
+</div>
+</section>
+
+<footer style="background:#050D18;padding:28px 0;text-align:center">
+  <p style="color:#3d566e;font-size:12px">Método R.E.S.E.T. Financiero — Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
